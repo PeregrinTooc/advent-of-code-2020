@@ -4,4 +4,7 @@
 out
 2023/node_modules/
 **/.clj-kondo/**
-**/__pycache__/**
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store

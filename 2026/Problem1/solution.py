@@ -1,18 +1,23 @@
-def count_occurences(input):
-        return [(6, 57)]
+def count_occurences(input : list[int]) -> list[tuple[int, int]]:
+        from collections import Counter
+        
+        return Counter(input).items()
 class solver:    
     
 
     def __init__(self, puzzleInput):
         self.puzzleInput = sorted(count_occurences([int(s) for s in puzzleInput]), key = lambda p: p[1], reverse= True)
-    def solve1(self): 
-        return 76*self.pickTop(0)*43
+    def solve1(self) -> int: 
+        return self.pickTop(0)*self.pickTop(1)*self.pickTop(2)
     
-    def pickTop(self,n):
-        return self.puzzleInput[n][1]
+    def solve2(self) -> int: 
+        return self.pickTop(-1)*self.pickTop(-2)*self.pickTop(-3)
+    
+    def pickTop(self,n) -> int:
+        return self.puzzleInput[n][0]
     
 
-def parseFile(filename='PuzzleInput.txt'):
+def parseFile(filename='PuzzleInput.txt') -> list[str]:
     import os
     relPath = filename
     absFilePath = os.path.dirname(__file__)
@@ -25,3 +30,4 @@ def parseFile(filename='PuzzleInput.txt'):
 if __name__ == '__main__':
     puzzleInput = parseFile()
     print(solver(puzzleInput).solve1())
+    print(solver(puzzleInput).solve2())
