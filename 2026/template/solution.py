@@ -2,19 +2,14 @@ class solver:
     pass
 
 
-def parseFile():
+def parseFile(filename='PuzzleInput.txt'):
     import os
-    relPath = 'PuzzleInput.txt'
+    relPath = filename
     absFilePath = os.path.dirname(__file__)
     absFilePath = os.path.join(absFilePath, relPath)
-
     with open(absFilePath, 'r') as file:
-        result = parsePuzzleInputFrom(file)
+        result = result = file.readlines()
     return result
-
-
-def parsePuzzleInputFrom(file):
-    pass
 
 
 if __name__ == '__main__':
