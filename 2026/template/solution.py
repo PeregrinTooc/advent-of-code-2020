@@ -1,6 +1,10 @@
 class solver:
-    pass
-
+    def __init__(self, puzzleInput):
+            self.puzzleInput = puzzleInput
+    def solve1(self):
+        pass
+    def solve2(self):
+            pass
 
 def parseFile(filename='PuzzleInput.txt'):
     import os
@@ -14,4 +18,5 @@ def parseFile(filename='PuzzleInput.txt'):
 
 if __name__ == '__main__':
     puzzleInput = parseFile()
-    print(solver(puzzleInput).solve())
+    print(solver(puzzleInput).solve1())
+    print(solver(puzzleInput).solve2())
