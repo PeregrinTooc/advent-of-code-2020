@@ -1,7 +1,7 @@
 def count_occurences(input : list[int]) -> list[tuple[int, int]]:
         from collections import Counter
         
-        return Counter(input).items()
+        return list(Counter(input).items())
 class solver:    
     
 
