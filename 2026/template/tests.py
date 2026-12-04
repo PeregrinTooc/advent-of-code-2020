@@ -1,11 +1,11 @@
 import unittest
 
-import solution
+from .solution import solver, parseFile
 
 
 class solvePuzzle(unittest.TestCase):
     def setUp(self) -> None:
-        self.input = solution.parseFile(filename="PuzzleInputTest.txt")
+        self.input = parseFile(filename="PuzzleInputTest.txt")
 
 
 if __name__ == "__main__":
