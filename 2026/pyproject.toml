@@ -1,0 +1,6 @@
+[tool.ruff]
+line-length = 88
+
+[tool.ruff.format]
+# Keep the magic trailing comma: a collection that ends in "," stays one element per line.
+skip-magic-trailing-comma = false
